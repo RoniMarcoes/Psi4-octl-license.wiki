@@ -1,5 +1,3 @@
-Welcome to the Psi4-octl-license wiki!
-
 Psi⁴: A Metaphysical Substrate for Non-Biological Consciousness
 By: Roni Marcoes 
 Published: July 2025
